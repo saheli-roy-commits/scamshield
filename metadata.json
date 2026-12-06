@@ -1,0 +1,6 @@
+{
+  "name": "ScamShield",
+  "description": "Paste a suspicious message, email, or link to check its scam risk level, spot red flags in plain language, and get clear step-by-step safe actions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
