@@ -13,16 +13,16 @@ interface SampleMessage {
 
 const SAMPLE_MESSAGES: SampleMessage[] = [
   {
-    id: "bank-otp",
-    title: "Urgent bank alert",
+    id: "sbi-kyc",
+    title: "Fake SBI KYC update",
     channel: "SMS",
-    text: "ALERT: Unauthorized login detected on your Chase account. Your access has been suspended. Verify immediately within 2 hours at http://chase-verify-security-alert.xyz/login and reply with your 6-digit OTP code to stop permanent closure.",
+    text: "Dear Customer, your SBI YONO account KYC has expired and your account will be blocked today. Update your PAN and KYC immediately to avoid suspension: http://sbi-kyc-update-alert.xyz/verify",
   },
   {
-    id: "delivery-fee",
-    title: "Parcel redelivery link",
+    id: "upi-refund",
+    title: "UPI refund scam",
     channel: "Text message",
-    text: "USPS Notice: Your package could not be delivered due to an unpaid $2.99 customs fee. Update your address and card details today to avoid return: https://bit.ly/3xUspsFee",
+    text: "Refund Approved: Rs. 2,450 refund from customer support is pending. Open your UPI app now and approve the collect request or share your UPI PIN to receive the amount immediately.",
   },
   {
     id: "safe-receipt",
